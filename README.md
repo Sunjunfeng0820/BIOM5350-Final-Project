@@ -46,12 +46,3 @@ The report’s display item of merit is Figure 1, saved as:
 - results/Figure1.pdf
 Panel A shows within-gene z-scores of log2(size-factor-normalized count + 1) across stages. Panel B shows replicate-adjusted log2 fold changes for day 50 versus NPC, with approximate 95% Wald confidence intervals. This is the same figure presented in the report.
 
-Other outputs include:
-Output	Description
-results/PCA_QC.png	                                 PCA of the 15 samples
-results/target_gene_timecourses.png	                 Expression trajectories for individual replicates
-results/DE_d50_vs_NPC_target_genes.csv	             Primary comparison for the eight selected genes
-results/temporal_comparisons_target_genes.csv	       Exploratory comparisons between stages
-results/sensitivity_without_CN5_d100.csv	           Sensitivity analysis results
-results/session_info.txt	                           R and package versions
-
